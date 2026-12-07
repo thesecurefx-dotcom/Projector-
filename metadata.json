@@ -1,0 +1,6 @@
+{
+  "name": "ADM Communication",
+  "description": "Luxury dark-gold electronics storefront for smartphones, audio devices, wearables, gaming gear, drones, and mobile accessories with instant search and online cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
